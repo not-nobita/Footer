@@ -1,0 +1,1 @@
+A modern website footer created with HTML and CSS, featuring social media icons (Font Awesome), navigation links, a subscription form, and a copyright section. Styled with a dark blue theme and clean layout for easy customization.
